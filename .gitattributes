@@ -449,4 +449,5 @@
 /Content/StarterContent/Audio/Starter_Birds01.uasset filter=lfs diff=lfs merge=lfs -text
 /Content/StarterContent/Audio/Starter_Wind05.uasset filter=lfs diff=lfs merge=lfs -text
 /Content/StarterContent/Audio/Starter_Wind06.uasset filter=lfs diff=lfs merge=lfs -text
+/Content/ParagonGreystone/Characters/Heroes/Greystone/BP_ThirdPersonCharacter.uasset filter=lfs diff=lfs merge=lfs -text
 Content/** filter=lfs diff=lfs merge=lfs -text
